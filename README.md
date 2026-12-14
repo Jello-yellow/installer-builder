@@ -2,7 +2,7 @@
 
 Turn any folder into one Windows setup file (`.exe`).
 
-**[Download InstallerBuilder.exe](https://github.com/Jello-yellow/installer-builder/raw/main/InstallerBuilder.exe)** — 419 KB, no install needed.
+**[Download InstallerBuilder.exe](https://github.com/Jello-yellow/installer-builder/releases/latest/download/InstallerBuilder.exe)** — 419 KB, no install needed. You can also take the file from the [repository](https://github.com/Jello-yellow/installer-builder/blob/main/InstallerBuilder.exe).
 
 Works on Windows 7, 8, 10 and 11. It needs .NET Framework 4, which is already on Windows 10 and 11.
 
